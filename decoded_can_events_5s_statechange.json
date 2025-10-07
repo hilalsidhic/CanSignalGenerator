@@ -1,0 +1,145 @@
+[
+  {
+    "interval_start": "12:49:45",
+    "events": {
+      "GEAR_LEVER": 4,
+      "STEER_TORQUE": 1,
+      "WHEEL_ENCODERS": 1
+    }
+  },
+  {
+    "interval_start": "12:49:50",
+    "events": {
+      "STEER_TORQUE": 1,
+      "GEAR_PACKET": 1,
+      "GEAR_LEVER": 1,
+      "CRUISE_CONTROL3": 2,
+      "CRUISE_CONTROL": 1,
+      "DRIVER_CONTROLS": 1
+    }
+  },
+  {
+    "interval_start": "12:49:55",
+    "events": {
+      "DRIVER_CONTROLS": 3,
+      "CRUISE_CONTROL3": 2,
+      "CRUISE_CONTROL": 2,
+      "GEAR_LEVER": 3,
+      "WHEEL_ENCODERS": 2,
+      "GEAR_PACKET": 1
+    }
+  },
+  {
+    "interval_start": "12:50:00",
+    "events": {
+      "CRUISE_CONTROL3": 3,
+      "CRUISE_CONTROL": 1,
+      "GEAR_PACKET": 2,
+      "WHEEL_ENCODERS": 1,
+      "GEAR_LEVER": 2
+    }
+  },
+  {
+    "interval_start": "12:50:05",
+    "events": {
+      "DRIVER_CONTROLS": 2,
+      "GEAR_LEVER": 2,
+      "GEAR_PACKET": 2,
+      "SEATBELT_SENSORS": 1
+    }
+  },
+  {
+    "interval_start": "12:50:10",
+    "events": {
+      "DRIVER_CONTROLS": 2,
+      "GEAR_LEVER": 3,
+      "STEER_TORQUE": 2,
+      "CRUISE_CONTROL2": 2,
+      "WHEEL_ENCODERS": 2,
+      "SEATBELT_SENSORS": 1
+    }
+  },
+  {
+    "interval_start": "12:50:15",
+    "events": {
+      "CRUISE_CONTROL3": 2,
+      "SEATBELT_SENSORS": 2,
+      "STEER_TORQUE": 3,
+      "GEAR_LEVER": 2,
+      "WHEEL_ENCODERS": 1
+    }
+  },
+  {
+    "interval_start": "12:50:20",
+    "events": {
+      "GEAR_LEVER": 1,
+      "WHEEL_ENCODERS": 3,
+      "SEATBELT_SENSORS": 1,
+      "STEER_TORQUE": 1
+    }
+  },
+  {
+    "interval_start": "12:50:25",
+    "events": {
+      "CRUISE_CONTROL3": 2,
+      "WHEEL_ENCODERS": 1,
+      "GEAR_LEVER": 1,
+      "DRIVER_CONTROLS": 3,
+      "STEER_TORQUE": 2,
+      "BRAKE_MODULE": 1
+    }
+  },
+  {
+    "interval_start": "12:50:30",
+    "events": {
+      "CRUISE_CONTROL": 2,
+      "CRUISE_CONTROL3": 4,
+      "DRIVER_CONTROLS": 1,
+      "BRAKE_MODULE": 1,
+      "GEAR_LEVER": 2,
+      "CRUISE_CONTROL2": 1,
+      "STEER_TORQUE": 1
+    }
+  },
+  {
+    "interval_start": "12:50:35",
+    "events": {
+      "WHEEL_ENCODERS": 5,
+      "STEER_TORQUE": 2,
+      "SEATBELT_SENSORS": 2,
+      "DRIVER_CONTROLS": 3,
+      "CRUISE_CONTROL3": 1
+    }
+  },
+  {
+    "interval_start": "12:50:40",
+    "events": {
+      "DRIVER_CONTROLS": 2,
+      "CRUISE_CONTROL3": 2,
+      "CRUISE_CONTROL2": 1,
+      "GEAR_LEVER": 1,
+      "WHEEL_ENCODERS": 1
+    }
+  },
+  {
+    "interval_start": "12:50:45",
+    "events": {
+      "DRIVER_CONTROLS": 1,
+      "STEER_TORQUE": 3,
+      "WHEEL_ENCODERS": 4,
+      "CRUISE_CONTROL3": 2,
+      "CRUISE_CONTROL2": 1,
+      "GEAR_LEVER": 1
+    }
+  },
+  {
+    "interval_start": "12:50:50",
+    "events": {
+      "CRUISE_CONTROL3": 1,
+      "WHEEL_ENCODERS": 2,
+      "STEER_TORQUE": 3,
+      "DRIVER_CONTROLS": 1,
+      "GEAR_LEVER": 1
+    }
+  }
+]
